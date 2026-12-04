@@ -12,10 +12,6 @@ This builds and runs an exported impulse locally on your machine. See the docume
  * Enter `./build/app` to run the application
  * Compare the output predictions to the predictions of the test sample in the Edge Impulse Studio
 
-## License
-
-[Apache License v2.0](https://www.apache.org/licenses/LICENSE-2.0)
-
 ## Debugging w/ Valgrind
 
 Build the container:
